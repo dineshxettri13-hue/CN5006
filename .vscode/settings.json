@@ -1,0 +1,7 @@
+{
+  "terminal.integrated.defaultProfile.windows": "Command Prompt",
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "editor.fontSize": 14,
+  "terminal.integrated.fontSize": 14,
+  "workbench.startupEditor": "none"
+}

@@ -1,0 +1,11 @@
+{
+  "info": { "name": "Week5 Student REST API - Dinesh Gharti 3215166", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json" },
+  "item": [
+    { "name": "GET all students", "request": { "method": "GET", "url": "http://localhost:3000/GetStudents" },
+      "event": [{ "listen": "test", "script": { "exec": ["pm.test('Status 200', () => pm.response.to.have.status(200));", "console.log(pm.response.text());"] } }] },
+    { "name": "POST add student 4", "request": { "method": "POST", "url": "http://localhost:3000/AddStudent/4/dinesh/24/BSc/dinesh@gm.com" },
+      "event": [{ "listen": "test", "script": { "exec": ["pm.test('Student4 added', () => pm.expect(pm.response.json()).to.have.property('Student4'));", "console.log(pm.response.text());"] } }] },
+    { "name": "DELETE student 3", "request": { "method": "DELETE", "url": "http://localhost:3000/delete/3" },
+      "event": [{ "listen": "test", "script": { "exec": ["pm.test('Student3 removed', () => pm.expect(pm.response.json().studentdata).to.not.have.property('Student3'));", "console.log(pm.response.text());"] } }] }
+  ]
+}
